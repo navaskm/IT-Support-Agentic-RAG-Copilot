@@ -1,0 +1,30 @@
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+
+# AI workflows
+langgraph
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector database
+langchain-pinecone
+pinecone
+
+# Document processing
+pypdf
+python-docx
+
+# Environment variables
+python-dotenv
+
+# Web search
+langchain-tavily
