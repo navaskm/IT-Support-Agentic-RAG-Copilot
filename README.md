@@ -236,6 +236,7 @@ FDE_Agentic_RAG_IT_Copilot/
 │   │   ├── core/
 │   │   │   ├── config.py
 │   │   │   └── logging.py
+│   │   │   └── __init__.py
 │   │   │
 │   │   ├── rag/
 │   │   │   ├── state.py
