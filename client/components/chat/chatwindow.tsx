@@ -17,7 +17,7 @@ import { sendMessage } from "@/lib/api";
 import type { ChatMessage as ChatMessageType } from "@/types/chat";
 
 import ChatMessage from "./chatmessage";
-import ChatInput from "./chatInput";
+import ChatInput from "./chatinput";
 import TypingIndicator from "../ui/typingindicator";
 
 interface Props {
