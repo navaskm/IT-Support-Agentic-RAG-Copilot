@@ -11,7 +11,7 @@ import {
 
 import type { ChatMessage as ChatMessageType } from "@/types/chat";
 
-import AgentTrace from "./AgentTrace";
+import AgentTrace from "./agenttrace";
 
 interface Props {
   message: ChatMessageType;

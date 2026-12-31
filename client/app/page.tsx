@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 
-import Sidebar from "@/components/layout/Sidebar";
-import ChatWindow from "@/components/chat/ChatWindow";
+import Sidebar from "@/components/layout/sidebar";
+import ChatWindow from "@/components/chat/chatwindow";
 
 export default function Home() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
