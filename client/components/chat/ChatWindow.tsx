@@ -18,7 +18,7 @@ import type { ChatMessage as ChatMessageType } from "@/types/chat";
 
 import ChatMessage from "./chatmessage";
 import ChatInput from "./chatInput";
-import TypingIndicator from "../ui/TypingIndicator";
+import TypingIndicator from "../ui/typingindicator";
 
 interface Props {
   resetKey: number;

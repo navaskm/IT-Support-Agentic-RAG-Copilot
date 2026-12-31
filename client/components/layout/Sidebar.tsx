@@ -9,7 +9,7 @@ import {
   CircleHelp,
   ShieldCheck,
 } from "lucide-react";
-import AdminDocumentUpload from "@/components/admin/AdminDocumentUpload";
+import AdminDocumentUpload from "@/components/admin/admindocumentupload";
 
 interface SidebarProps {
   onNewChat: () => void;
