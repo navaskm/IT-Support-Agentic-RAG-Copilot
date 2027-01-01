@@ -3,21 +3,37 @@ from typing_extensions import TypedDict
 from pydantic import BaseModel, Field
 from langchain_core.documents import Document
 
-# class RouteDecision(BaseModel):
-#     route: Literal["kb", "direct"] = Field(description="kb for IT/support questions; direct for greetings/simple chat")
-
-# class EvidenceGrade(BaseModel):
-#     grade: Literal["good", "weak"] = Field(description="Whether evidence is sufficient to answer")
 
 class RouteDecision(BaseModel):
     route: Literal["kb", "direct"] = Field(
-        description="kb for IT/support questions; direct for greetings/simple chat"
+        description=(
+            "Choose kb for company-specific information, IT support, "
+            "technical questions, policies, and troubleshooting. "
+            "Choose direct for greetings, thanks, and general conversation."
+        )
     )
+
+
+class KBAnswer(BaseModel):
+    sufficient: bool = Field(
+        description=(
+            "True only when the retrieved knowledge-base documents "
+            "contain enough relevant evidence to answer the question accurately."
+        )
+    )
+    answer: str = Field(
+        description=(
+            "A clear, helpful answer based only on the retrieved documents. "
+            "If evidence is insufficient, return an empty string."
+        )
+    )
+
 
 class EvidenceGrade(BaseModel):
     grade: Literal["good", "weak"] = Field(
-        description="Whether evidence is sufficient to answer"
+        description="Whether the web search evidence is sufficient to answer."
     )
+
 
 class AgentState(TypedDict):
     question: str
